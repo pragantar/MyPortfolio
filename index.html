@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prajwal Chand</title>
+<meta name="description" content="Prajwal Chand works in banking in Kathmandu and researches digital finance, phone security and AI strategy in emerging markets.">
+<meta name="theme-color" content="#cf2a1c">
+<meta property="og:title" content="Prajwal Chand">
+<meta property="og:description" content="Banking and research in Kathmandu, drawn with 62,745 dots: one for each person in the study.">
+<meta property="og:type" content="website">
+<!-- When the site has an address, put it in front of img/share.jpg: link previews need the full URL -->
+<meta property="og:image" content="img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23cf2a1c'/%3E%3Cpath d='M16 6a6 6 0 0 1 3 11.2L21 26H11l2-8.8A6 6 0 0 1 16 6z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wdth,wght@75..125,100..800&family=Anek+Latin:wdth,wght@75..125,100..800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#research">Skip to research</a>
+
+<!-- One canvas for the whole page. It sits above section grounds and below text. -->
+<div class="field" aria-hidden="true"><canvas id="dots"></canvas></div>
+
+<nav class="top" aria-label="Main">
+  <a class="ne" lang="ne" href="#top" aria-label="Prajwal Chand, back to top">प्रज्वल चन्द</a>
+  <span class="links">
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#banking">Banking</a>
+    <a href="#path">Path</a>
+    <a href="#contact">Contact</a>
+  </span>
+</nav>
+
+<div class="opening" data-ground="red" id="top">
+<header class="hero">
+  <h1>Prajwal <span>Chand</span></h1>
+  <svg class="mask" viewBox="0 0 1 1" preserveAspectRatio="none" aria-hidden="true"><path d=""/></svg>
+  <p class="lede">Business support officer at a bank in Kathmandu. I research how people protect the money on their phones.</p>
+  <div class="stage peak" id="s-hero"></div>
+  <p class="hint">These mountains are 62,745 dots, one for each person in my latest study. Scroll and they’ll rearrange, first into me, then into what I found.</p>
+</header>
+
+<section class="about" id="about">
+  <div class="in">
+    <h2>I’m Prajwal.</h2>
+    <p class="big">I support lending at a development bank and research digital banking, phone security and AI strategy in emerging markets.</p>
+    <p class="big">Before that came audit, compliance, credit and post-earthquake reconstruction, plus an MBA in finance.</p>
+    <p class="go"><a href="#contact">Get in touch</a> <a href="https://www.linkedin.com/in/prajjwal-chand-48a874127/">LinkedIn</a> <a href="https://github.com/pragantar">GitHub</a></p>
+  </div>
+  <div class="stage" id="s-face">
+    <img src="img/prajwal-1080.webp" srcset="img/prajwal-1080.webp 1080w, img/prajwal-2156.webp 2156w" sizes="(max-width: 860px) 100vw, min(56vw, 960px)" width="2156" height="2132" alt="Prajwal Chand in a black suit and tie, smiling slightly.">
+  </div>
+</section>
+</div>
+
+<main>
+<section id="research" class="lock">
+  <div class="in head">
+    <h2>Who locks the door?</h2>
+    <div>
+      <p class="big">When a phone is also a bank account, the screen lock is its front door. I used World Bank survey data from 74 economies to see who uses it.</p>
+      <p class="quiet">Education gaps in mobile phone protection and digital safety across 74 economies. Chand, P. Work in progress, December 2026.</p>
+    </div>
+  </div>
+
+  <div class="in">
+    <div class="bar-top">
+      <div class="seg" role="group" aria-label="Arrange the dots">
+        <button type="button" id="by-edu" aria-pressed="true">By education</button>
+        <button type="button" id="by-eco" aria-pressed="false">By country</button>
+      </div>
+      <p class="key"><i class="k0"></i>locks their phone <i class="k1"></i>doesn’t</p>
+    </div>
+
+    <div class="cols" id="edu-labels">
+      <div style="flex:21296"><b>41%</b><span>Primary or less</span></div>
+      <div style="flex:34462"><b>71%</b><span>Secondary</span></div>
+      <div style="flex:6987"><b>83%</b><span>Tertiary</span></div>
+    </div>
+    <div class="readout" id="eco-readout" hidden>
+      <label for="eco">Country</label>
+      <select id="eco"></select>
+      <p aria-live="polite"><b id="eco-rate"></b> <span id="eco-text"></span></p>
+    </div>
+
+    <div class="stage" id="s-lock" role="img" aria-label="62,745 dots, one per person asked. 41% of people with primary education or less lock their phone, against 71% with secondary and 83% with tertiary education."></div>
+    <p class="note" id="lock-note">One dot per phone owner asked. Block widths follow the number of people; shares are survey-weighted.</p>
+  </div>
+
+  <div class="in split">
+    <div>
+      <h3>Better access closes half of one gap, and hardly touches the other.</h3>
+      <p>Compared with people who finished primary school or less, graduates are 28 points more likely to lock their phone, even after allowing for age, gender, income, work and where they live. Give everyone the same internet, account and smartphone access and half of that gap goes.</p>
+      <p>Changing a PIN without help is different. That gap barely moves, which points to skills rather than devices.</p>
+    </div>
+    <div class="gaps">
+      <figure>
+        <figcaption>Locks their phone</figcaption>
+        <div class="g"><i style="--v:28"></i><b>28.0</b><span>points</span></div>
+        <div class="g after"><i style="--v:13.8"></i><b>13.8</b><span>with equal access</span></div>
+      </figure>
+      <figure>
+        <figcaption>Can change the PIN without help</figcaption>
+        <div class="g"><i style="--v:17.7"></i><b>17.7</b><span>points</span></div>
+        <div class="g after"><i style="--v:15"></i><b>15.0</b><span>with equal access</span></div>
+      </figure>
+      <p class="note">Gap between tertiary and primary education or less, in percentage points.</p>
+    </div>
+  </div>
+
+  <div class="in foot">
+    <p>Survey-weighted fixed-effects logit and a two-step multilevel design on Global Findex 2025 microdata, estimated with a Newton–Raphson routine I wrote in NumPy.</p>
+    <p class="go"><a href="https://github.com/pragantar/findex2025-device-protection">Replication code</a> <a href="https://github.com/pragantar/who-locks-the-door">Explorer app source</a></p>
+  </div>
+</section>
+
+<section class="firms" id="buzzwords">
+  <div class="in head">
+    <h2>Beyond AI buzzwords</h2>
+    <div>
+      <p class="big">All 18 firms could name an AI project. Eight could put a number on what it achieved.</p>
+      <p class="quiet">A descriptive content analysis of AI strategic positioning in Indian technology firms. Chand, P., &amp; Chand, R. Working paper, SSRN, September 2026.</p>
+    </div>
+  </div>
+  <div class="in">
+    <div class="stage" id="s-firms" role="img" aria-label="Of 18 firms, 18 name a concrete AI initiative, 11 document a client deployment and 8 report a quantified outcome.">
+      <p style="--r:0"><b>18</b> name a concrete AI initiative</p>
+      <p style="--r:1"><b>11</b> document a client using it <small>61.1%, 95% CI 38.6–79.7</small></p>
+      <p style="--r:2"><b>8</b> report a measured result <small>44.4%</small></p>
+    </div>
+  </div>
+  <div class="in foot">
+    <p>We hand-coded what 18 listed firms disclosed about AI between 2024 and 2026, scoring each from 0 to 3 with a source behind every score. Small-cap firms scored highest. The results became a checklist banks can use to screen AI vendors.</p>
+    <p class="go"><a href="https://ssrn.com/abstract=7591038">Read it on SSRN</a></p>
+  </div>
+</section>
+
+<section id="banking" class="bank" data-ground="dark">
+  <div class="in two">
+    <div>
+      <h2>The day job is lending.</h2>
+      <p class="big">I’m a business support officer at the Kathmandu regional office of Kamana Sewa Bikas Bank, where I’ve worked since November 2025.</p>
+      <dl>
+        <div><dt>NPR 150 million</dt><dd>in mortgage and business loans I brought in through my own client relationships, about USD 1 million.</dd></div>
+        <div><dt>NPR 2 billion</dt><dd>regional loan target the Kathmandu team reached with my support on documentation, rate negotiation and daily reviews, about USD 13.5 million.</dd></div>
+      </dl>
+    </div>
+    <div class="stage" id="s-rs" role="img" aria-label="The Nepali rupee sign, drawn like a banknote engraving."></div>
+  </div>
+  <div class="in risk">
+    <h3>I use Python to spot which loans are heading for trouble.</h3>
+    <ol>
+      <li>Pass</li><li>Watch list</li><li>Substandard</li><li>Doubtful</li><li>Loss</li>
+    </ol>
+    <p>Machine-learning models in pandas and scikit-learn sort borrowers into Nepal Rastra Bank’s five loan categories, flag loans due for renewal and pick out accounts at risk of default. That feeds the team’s monitoring and recovery work. I also plan branch campaigns: customer segments, daily KPI tracking, and deposits and loans against target.</p>
+  </div>
+</section>
+
+<section id="path" class="path">
+  <div class="in head">
+    <h2>How I got here</h2>
+    <div><p class="big">Reconstruction finance, community training, credit, compliance and audit. Two business degrees along the way.</p></div>
+  </div>
+  <div class="in">
+    <div class="stage chart" id="s-path" role="img" aria-label="Timeline from 2014 to 2026. Six jobs run almost back to back from 2019. A bachelor’s degree in Finland runs from 2014 to 2018 and an MBA from 2022 to 2024.">
+      <div class="lane">
+        <span class="lab" style="--s:2019.33">Finance</span><i class="bar" style="--s:2019.33;--e:2020"></i>
+        <span class="lab" style="--s:2020.42">Field work</span><i class="bar" style="--s:2020.42;--e:2021.55"></i>
+        <span class="lab" style="--s:2022.08">Credit</span><i class="bar" style="--s:2022.08;--e:2023.12"></i>
+        <span class="lab" style="--s:2023.5">Law</span><i class="bar" style="--s:2023.5;--e:2024"></i>
+        <span class="lab" style="--s:2024.33">Audit</span><i class="bar" style="--s:2024.33;--e:2025.83"></i>
+        <span class="lab" style="--s:2025.87">Banking</span><i class="bar" style="--s:2025.87;--e:2026.98"></i>
+      </div>
+      <div class="lane study">
+        <span class="lab" style="--s:2014.67">Bachelor’s, Finland</span><i class="bar" style="--s:2014.67;--e:2018.75"></i>
+        <span class="lab" style="--s:2022">MBA, Nepal</span><i class="bar" style="--s:2022;--e:2024.05"></i>
+      </div>
+      <div class="years"><span style="--s:2014">2014</span><span style="--s:2016">2016</span><span style="--s:2018">2018</span><span style="--s:2020">2020</span><span style="--s:2022">2022</span><span style="--s:2024">2024</span><span style="--s:2026">2026</span></div>
+    </div>
+    <p class="key"><i class="k0"></i>work <i class="k1"></i>study</p>
+    <ol class="rows">
+        <li><h3>Business Support Officer</h3><p>Kamana Sewa Bikas Bank, Kathmandu. Loan-risk models, campaign analytics and lending.</p><p class="quiet">Since November 2025</p></li>
+        <li><h3>Audit Associate</h3><p>N.B. Chand &amp; Associates, Lalitpur. Planned and ran financial-statement audits, tested internal controls and wrote the reports. Promoted from intern in August 2024.</p><p class="quiet">May 2024 to November 2025</p></li>
+        <li><h3>Corporate Law and Compliance Intern</h3><p>Jeet Law Associates, Lalitpur. Monthly and quarterly statements, tax filings and governance documents.</p><p class="quiet">July to December 2023</p></li>
+        <li><h3>Trainee Credit and Customer Relationship Assistant</h3><p>Nepal Investment Mega Bank, Kathmandu. Assessed credit proposals and repayment capacity, generated leads and kept CRM records in Finacle and Finastra Fusion AML.</p><p class="quiet">February 2022 to February 2023</p></li>
+        <li><h3>MBA, Finance</h3><p>King’s College, Kathmandu, with Westcliff University, USA. GPA 3.85 out of 4.</p><p class="quiet">January 2022 to January 2024</p></li>
+        <li><h3>Field Supervisor, Ending Child Marriage</h3><p>Nepal Red Cross Society, Baitadi, on a UNFPA-supported programme. Ran local trainings and formed Rupantaran groups teaching adolescents social and financial skills.</p><p class="quiet">June 2020 to July 2021</p></li>
+        <li><h3>Finance Assistant, Rebuild Nepal</h3><p>D. Gary Young Living Foundation, Lalitpur. Month-end closing and financial statements for post-earthquake reconstruction.</p><p class="quiet">May to December 2019</p></li>
+        <li><h3>BBA, International Business</h3><p>Satakunta University of Applied Sciences, Rauma, Finland. Published thesis on competitive risk management in a handicrafts business.</p><p class="quiet">September 2014 to September 2018</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="kit">
+  <div class="in award">
+    <h2>National finalist, Map the System</h2>
+    <p class="big">Best of three in Nepal in 2023, representing King’s College with systems research on child marriage. The programme is run by the Skoll Centre at Oxford’s Saïd Business School.</p>
+  </div>
+  <dl class="in tools">
+    <div><dt>Code</dt><dd>Python, pandas, NumPy, statsmodels, scikit-learn, matplotlib, Git and GitHub</dd></div>
+    <div><dt>Statistics</dt><dd>Maximum likelihood, <span class="nb">survey-weighted</span> and <span class="nb">fixed-effects</span> logit, multilevel models, meta-regression <small>Also average marginal effects, cluster-robust standard errors and nonparametric tests</small></dd></div>
+    <div><dt>Research</dt><dd>Hypothesis development, content analysis, rubric design, robustness checks <small>In reproducible workflows, on large survey microdata</small></dd></div>
+    <div><dt>Certificates</dt><dd>HarvardX, IBM, NIMB and IBI <small>Probability; Data Science: Wrangling; Python for Data Science; Cybersecurity Basics; KYC/AML/CFT; Information Security for Banking</small></dd></div>
+    <div><dt>Languages</dt><dd>Nepali and English <small>Native, and full professional proficiency</small></dd></div>
+  </dl>
+</section>
+</main>
+
+<footer id="contact" class="end" data-ground="red">
+  <div class="in two">
+    <div>
+      <h2>The door’s open.</h2>
+      <p class="big">I’d like to hear from people working on digital financial inclusion, cybersecurity behaviour, digital banking, or AI strategy in emerging markets.</p>
+      <p class="mail"><a href="mailto:prajwalchandthakuri47@gmail.com">prajwalchandthakuri47<wbr>@gmail.com</a></p>
+      <p class="go"><a href="https://www.linkedin.com/in/prajjwal-chand-48a874127/">LinkedIn</a> <a href="https://github.com/pragantar">GitHub</a></p>
+      <p class="quiet">Kathmandu, Nepal. References available on request.</p>
+    </div>
+    <div class="stage" id="s-door" role="img" aria-label="An open doorway with light spilling out."></div>
+  </div>
+  <p class="in src">Survey data: World Bank, Global Findex Database 2025, <a href="https://doi.org/10.48529/bk9n-8r43">doi.org/10.48529/bk9n-8r43</a></p>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/face.js"></script>
+<script src="js/shapes.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
